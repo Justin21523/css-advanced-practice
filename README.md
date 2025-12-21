@@ -22,6 +22,7 @@ python -m http.server 3000
 - [x] 01-cascade-specificity：理解 cascade/繼承/優先度，檢視選擇器影響。
 - [ ] 02-box-model-display：控制盒模型、display 與常用單位。
 - [ ] 03-flex-layout：flex 佈局與主軸/交叉軸對齊練習。
+- [ ] 04-flex-advanced：flex 進階行為與多列對齊。
 - [ ] 更多單元將按 roadmap 推進。
 
 ## 提交習慣

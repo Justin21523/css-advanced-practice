@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit 04 - Flex Advanced</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <p class="eyebrow">Unit 04 · Flex Advanced</p>
+        <h1 class="hero__title">掌握 Flex 的邊界與策略</h1>
+        <p class="hero__lead">
+          進階篇聚焦在基準寬度、縮小行為、多列對齊與視覺排序，讓你在複雜佈局中依然可控。
+        </p>
+        <a class="cta" href="#practice">進入練習</a>
+      </header>
+
+      <section id="practice" class="sections">
+        <article class="card">
+          <h2>卡片最小寬度策略</h2>
+          <p>讓卡片等寬並可在窄螢幕換行。</p>
+          <div class="product-row">
+            <div class="product">
+              <p class="product__title">Basic Kit</p>
+              <p class="product__note">Starter pack</p>
+            </div>
+            <div class="product">
+              <p class="product__title">Team Kit</p>
+              <p class="product__note">For 4-6 people</p>
+            </div>
+            <div class="product">
+              <p class="product__title">Studio Kit</p>
+              <p class="product__note">Pro workflow</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>基準寬度與縮小行為</h2>
+          <p>觀察基準寬度與 min-width 的差異。</p>
+          <div class="feature-row">
+            <div class="feature">
+              <p class="feature__title">Smart Layout</p>
+              <p class="feature__meta">Basis 260px</p>
+            </div>
+            <div class="feature">
+              <p class="feature__title">Auto Insights</p>
+              <p class="feature__meta">Shrink allowed</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>多列對齊</h2>
+          <p>讓多列徽章平均分配列間空間。</p>
+          <div class="badge-row">
+            <span class="badge">align-content</span>
+            <span class="badge">flex-wrap</span>
+            <span class="badge">basis</span>
+            <span class="badge">shrink</span>
+            <span class="badge">grow</span>
+            <span class="badge">auto</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>閱讀順序與視覺順序（可選）</h2>
+          <p>調整視覺順序，同時保持 DOM 閱讀順序。</p>
+          <div class="order">
+            <div class="order__summary">
+              <p class="order__title">Order #502</p>
+              <p class="order__meta">2 items · ETA 2 days</p>
+            </div>
+            <button class="btn" type="button">Track</button>
+            <p class="order__meta order__meta--highlight">Priority</p>
+          </div>
+        </article>
+      </section>
+    </div>
+  </body>
+</html>
