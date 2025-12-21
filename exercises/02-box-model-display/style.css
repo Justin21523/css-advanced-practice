@@ -48,6 +48,7 @@ body {
   margin: 0 0 8px;
   font-size: 32px;
   line-height: 1.1;
+  border: 2px solid red; /**/
 }
 
 .hero__lead {
@@ -87,6 +88,7 @@ body {
   box-shadow: 0 14px 32px rgba(0, 0, 0, 0.2);
 }
 
+
 .card h2 {
   margin: 0 0 10px;
   color: var(--muted-strong);
@@ -112,6 +114,8 @@ body {
 }
 
 .pill {
+  display: inline-flex;
+  align-items: center;
   background: rgba(34, 197, 94, 0.12);
   border: 1px solid rgba(34, 197, 94, 0.5);
   color: #bbf7d0;
@@ -123,7 +127,7 @@ body {
 
 .box-row {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 320px));
   gap: 12px;
 }
 
@@ -135,7 +139,6 @@ body {
 }
 
 .box--tight {
-  width: 320px;
   margin: 0 auto;
   padding: 20px;
   border: 8px solid rgba(250, 204, 21, 0.7);
@@ -149,6 +152,8 @@ body {
 }
 
 .pricing__item {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 320px));
+  gap: 12px;
   padding: 14px 16px;
   border: 1px solid var(--border);
   border-radius: 12px;
@@ -157,10 +162,11 @@ body {
 
 .pricing__price {
   font-size: 28px;
-  margin: 0 0 8px;
+  margin: 0 0 12px;
 }
 
 .pricing__note {
+  flex: 2;
   margin: 0 0 12px;
   color: var(--muted);
 }
