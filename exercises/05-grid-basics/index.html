@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit 05 - Grid Basics</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <p class="eyebrow">Unit 05 · Grid Basics</p>
+        <h1 class="hero__title">用 Grid 建立 2D 版面骨架</h1>
+        <p class="hero__lead">
+          這個單元聚焦在 grid 的欄列分配、彈性欄位與跨欄控制，建立能自適應的卡片與圖片牆。
+        </p>
+        <a class="cta" href="#practice">開始練習</a>
+      </header>
+
+      <section id="practice" class="sections">
+        <article class="card">
+          <h2>自適應卡片列</h2>
+          <p>用 auto-fit 與 minmax 建立可彈性縮放的欄位。</p>
+          <div class="grid-cards">
+            <div class="card-item">
+              <p class="card-item__title">Layout</p>
+              <p class="card-item__meta">Grid fundamentals</p>
+            </div>
+            <div class="card-item">
+              <p class="card-item__title">Spacing</p>
+              <p class="card-item__meta">Gap & alignment</p>
+            </div>
+            <div class="card-item card--feature">
+              <p class="card-item__title">Featured</p>
+              <p class="card-item__meta">Span two columns</p>
+            </div>
+            <div class="card-item">
+              <p class="card-item__title">Columns</p>
+              <p class="card-item__meta">fr & minmax</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>圖片牆</h2>
+          <p>固定列高與多欄網格的搭配。</p>
+          <div class="gallery">
+            <div class="tile">01</div>
+            <div class="tile">02</div>
+            <div class="tile">03</div>
+            <div class="tile">04</div>
+            <div class="tile">05</div>
+            <div class="tile">06</div>
+            <div class="tile">07</div>
+            <div class="tile">08</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>儀表板（可選）</h2>
+          <p>用 grid-template-areas 管理主內容與側欄。</p>
+          <div class="dashboard">
+            <div class="dashboard__main">
+              <p class="card-item__title">Main</p>
+              <p class="card-item__meta">Primary content</p>
+            </div>
+            <div class="dashboard__aside">
+              <p class="card-item__title">Aside</p>
+              <p class="card-item__meta">Secondary info</p>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit 06 - Grid Advanced</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <p class="eyebrow">Unit 06 · Grid Advanced</p>
+        <h1 class="hero__title">掌握 Grid 的隱式排版與補洞</h1>
+        <p class="hero__lead">
+          進階篇聚焦在隱式網格、dense 補洞、對齊控制與自適應策略，協助你處理更複雜的格線案例。
+        </p>
+        <a class="cta" href="#practice">開始練習</a>
+      </header>
+
+      <section id="practice" class="sections">
+        <article class="card">
+          <h2>隱式列高度</h2>
+          <p>超出的項目要用固定高度列排下去。</p>
+          <div class="board">
+            <div class="board__item">A</div>
+            <div class="board__item board__item--wide">B wide</div>
+            <div class="board__item">C</div>
+            <div class="board__item">D</div>
+            <div class="board__item board__item--wide">E wide</div>
+            <div class="board__item">F</div>
+            <div class="board__item">G</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>對齊控制</h2>
+          <p>方塊內容在格子內置中。</p>
+          <div class="tiles">
+            <div class="tile">01</div>
+            <div class="tile">02</div>
+            <div class="tile">03</div>
+            <div class="tile">04</div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>隱式欄（可選）</h2>
+          <p>用 grid-auto-columns 觀察隱式欄寬。</p>
+          <div class="rail">
+            <div class="rail__item">One</div>
+            <div class="rail__item">Two</div>
+            <div class="rail__item">Three</div>
+            <div class="rail__item">Four</div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </body>
+</html>
