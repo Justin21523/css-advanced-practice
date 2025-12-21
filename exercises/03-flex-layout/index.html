@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit 03 - Flex Layout</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <p class="eyebrow">Unit 03 · Flex Layout</p>
+        <h1 class="hero__title">用 Flex 把排列變得可控</h1>
+        <p class="hero__lead">
+          這個單元聚焦在 flex 的主軸/交叉軸、項目伸縮與對齊技巧，透過工具列、
+          統計卡片與媒體列的實作，讓你把「排版」變成可預期的行為。
+        </p>
+        <div class="hero__actions">
+          <a class="cta" href="#practice">開始練習</a>
+          <button class="cta cta--ghost" type="button">查看重點</button>
+        </div>
+      </header>
+
+      <section id="practice" class="sections">
+        <article class="card">
+          <h2>工具列對齊</h2>
+          <p>先讓品牌、導覽與按鈕排列在同一行，並學會主軸分配。</p>
+          <div class="toolbar">
+            <div class="toolbar__brand">FlexLab</div>
+            <nav class="toolbar__nav">
+              <a href="#">Overview</a>
+              <a href="#">Lessons</a>
+              <a href="#">Guide</a>
+            </nav>
+            <div class="toolbar__actions">
+              <button class="btn" type="button">Get Started</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>等寬統計卡片</h2>
+          <p>用 flex 讓卡片等寬並可換行。</p>
+          <div class="stats">
+            <div class="stat">
+              <p class="stat__label">完成單元</p>
+              <p class="stat__value">12</p>
+            </div>
+            <div class="stat">
+              <p class="stat__label">練習題</p>
+              <p class="stat__value">48</p>
+            </div>
+            <div class="stat">
+              <p class="stat__label">平均耗時</p>
+              <p class="stat__value">25m</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>媒體列排列</h2>
+          <p>縮圖、標題與按鈕同列，讓按鈕靠右。</p>
+          <div class="media-list">
+            <div class="media">
+              <div class="media__thumb">01</div>
+              <div class="media__content">
+                <p class="media__title">Flex Fundamentals</p>
+                <p class="media__meta">7 lessons · 35 min</p>
+              </div>
+              <button class="btn btn--ghost" type="button">Explore</button>
+            </div>
+            <div class="media">
+              <div class="media__thumb">02</div>
+              <div class="media__content">
+                <p class="media__title">Space &amp; Alignment</p>
+                <p class="media__meta">5 lessons · 20 min</p>
+              </div>
+              <button class="btn btn--ghost" type="button">Explore</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>晶片列（可選）</h2>
+          <p>用 gap 控制間距，觀察 inline 空白的差異。</p>
+          <div class="chip-row">
+            <span class="chip">flex-grow</span>
+            <span class="chip">flex-shrink</span>
+            <span class="chip">flex-basis</span>
+            <span class="chip">auto margin</span>
+          </div>
+        </article>
+      </section>
+    </div>
+  </body>
+</html>

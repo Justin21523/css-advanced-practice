@@ -6,7 +6,7 @@
   - [ ] 03 typography / color / contrast
 
 - **階段 B｜佈局核心**  
-  - [ ] flex（基礎 → 進階模式）  
+  - [ ] flex（基礎 → 進階模式；`exercises/03-flex-layout/`）  
   - [ ] grid（基礎 → subgrid 覆蓋）  
   - [ ] position / stacking context / z-index / BFC  
   - [ ] container queries（環境允許時）
