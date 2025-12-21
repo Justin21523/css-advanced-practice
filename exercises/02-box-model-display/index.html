@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit 02 - Box Model / Display / Units</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <p class="eyebrow">Unit 02 · Box Model / Display / Units</p>
+        <h1 class="hero__title">讓尺寸與間距可控：盒模型與顯示模式</h1>
+        <p class="hero__lead">
+          調整 box-sizing、display 與長度單位，避免溢出與意外的行內間隙，讓按鈕與卡片在不同視窗保持一致。
+        </p>
+        <a class="cta" href="#practice">前往練習</a>
+      </header>
+
+      <section id="practice" class="sections">
+        <article class="card">
+          <h2>盒模型對寬度的影響</h2>
+          <p>比較預設盒模型與 border-box，並在固定寬度時確認是否超出容器。</p>
+          <div class="sample box-row">
+            <div class="box">預設盒模型：padding/border 會撐大寬度。</div>
+            <div class="box box--tight">
+              目標：讓這個盒子含邊框寬度不超過 320px，並保持 padding 空間。
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>行內 vs inline-block</h2>
+          <p>行內元素無法設定寬高；inline-block 可設定但會受行內空白影響。</p>
+          <div class="pill-row">
+            <span class="pill">inline?</span>
+            <span class="pill pill--warn">調整 display</span>
+            <span class="pill">減少間距</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h2>自適應標題與價格</h2>
+          <p>用 clamp() 控制文字大小區間，並比較 block/flex 對排列的影響。</p>
+          <div class="pricing">
+            <div class="pricing__item">
+              <p class="pricing__price">$18</p>
+              <p class="pricing__note">入門方案：適合個人或小型練習。</p>
+              <button class="cta">選擇方案</button>
+            </div>
+            <div class="pricing__item">
+              <p class="pricing__price">$42</p>
+              <p class="pricing__note">專業方案：附加優先支援與更多示例。</p>
+              <button class="cta">升級專業</button>
+            </div>
+          </div>
+        </article>
+      </section>
+    </div>
+  </body>
+</html>

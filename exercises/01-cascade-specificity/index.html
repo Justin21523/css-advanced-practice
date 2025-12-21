@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unit 01 - Cascade & Specificity</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <p class="eyebrow">Unit 01 · Cascade / Specificity</p>
+        <h1 class="hero__title">控制 CSS 優先度：避免「為什麼沒套用」</h1>
+        <p class="hero__lead">
+          你將練習讀出 cascade 順序、理解 specificity，並利用繼承減少重複。試著用更好的選擇器，而非 `!important`，解決樣式衝突。
+        </p>
+        <button class="cta primary">主要行動 CTA</button>
+      </header>
+
+      <main class="layout">
+        <article class="card">
+          <div class="tag">低特定性層</div>
+          <h2>基礎樣式</h2>
+          <p class="card__body">
+            此卡片用低特定性選擇器設定字體與色彩，適合被後續規則覆蓋。閱讀 CSS 找出哪些屬性可被繼承。
+          </p>
+          <button class="cta">次要按鈕</button>
+        </article>
+
+        <article class="card highlight">
+          <div class="tag">同等特定性 · 後宣告覆蓋</div>
+          <h2 style="color: #facc15;">行內樣式示範</h2>
+          <p class="card__body">
+            行內樣式在 specificity 上較高，能蓋過外部 CSS。嘗試在外部樣式中使用更好的選擇器調整其外觀。
+          </p>
+          <button class="cta primary">高亮按鈕</button>
+        </article>
+      </main>
+    </div>
+  </body>
+</html>
