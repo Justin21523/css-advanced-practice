@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillHub Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <div class="site-header__brand">
+          <span class="logo">SkillHub</span>
+        </div>
+        <nav class="site-header__nav">
+          <a href="#">Learning</a>
+          <a href="#">Tracks</a>
+          <a href="#">Community</a>
+          <a href="#">Pricing</a>
+        </nav>
+        <div class="site-header__actions">
+          <button class="btn btn--ghost" type="button">Log in</button>
+          <button class="btn" type="button">Start free</button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero__content">
+            <p class="eyebrow">Skill dashboard</p>
+            <h1 class="hero__title">Build mastery with focused sprints.</h1>
+            <p class="hero__lead">
+              Track your learning rhythm, review active modules, and stay aligned with your next
+              milestone.
+            </p>
+            <div class="hero__actions">
+              <button class="btn" type="button">View roadmap</button>
+              <button class="btn btn--ghost" type="button">Export plan</button>
+            </div>
+          </div>
+          <div class="hero__panel">
+            <div class="panel-card">
+              <p class="panel-card__label">Next review</p>
+              <p class="panel-card__value">Friday, 4:30 PM</p>
+            </div>
+            <div class="panel-card">
+              <p class="panel-card__label">Active sprint</p>
+              <p class="panel-card__value">Grid layouts</p>
+            </div>
+            <div class="panel-card panel-card--accent">
+              <p class="panel-card__label">Focus level</p>
+              <p class="panel-card__value">88%</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="stats">
+          <div class="stat">
+            <p class="stat__label">Completed units</p>
+            <p class="stat__value">18</p>
+          </div>
+          <div class="stat">
+            <p class="stat__label">Hours logged</p>
+            <p class="stat__value">42h</p>
+          </div>
+          <div class="stat">
+            <p class="stat__label">Weekly streak</p>
+            <p class="stat__value">5 days</p>
+          </div>
+          <div class="stat">
+            <p class="stat__label">Notes created</p>
+            <p class="stat__value">126</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section__header">
+            <h2>Active courses</h2>
+            <button class="btn btn--ghost" type="button">View all</button>
+          </div>
+          <div class="course-grid">
+            <article class="course-card course-card--feature">
+              <p class="course-card__eyebrow">Featured</p>
+              <h3 class="course-card__title">Advanced CSS Layouts</h3>
+              <p class="course-card__meta">12 lessons · 3h 20m</p>
+            </article>
+            <article class="course-card">
+              <p class="course-card__eyebrow">Flex</p>
+              <h3 class="course-card__title">Responsive toolbars</h3>
+              <p class="course-card__meta">6 lessons · 1h</p>
+            </article>
+            <article class="course-card">
+              <p class="course-card__eyebrow">Grid</p>
+              <h3 class="course-card__title">Dashboard systems</h3>
+              <p class="course-card__meta">8 lessons · 1h 45m</p>
+            </article>
+            <article class="course-card">
+              <p class="course-card__eyebrow">Motion</p>
+              <h3 class="course-card__title">Micro interactions</h3>
+              <p class="course-card__meta">5 lessons · 55m</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section dashboard">
+          <div class="dashboard__main">
+            <h2>Progress overview</h2>
+            <div class="progress-grid">
+              <div class="progress-card">
+                <p class="progress-card__label">Focus</p>
+                <p class="progress-card__value">Deep work</p>
+              </div>
+              <div class="progress-card">
+                <p class="progress-card__label">Next milestone</p>
+                <p class="progress-card__value">CSS containers</p>
+              </div>
+              <div class="progress-card">
+                <p class="progress-card__label">Stability</p>
+                <p class="progress-card__value">75%</p>
+              </div>
+            </div>
+          </div>
+          <aside class="dashboard__aside">
+            <h3>Upcoming sessions</h3>
+            <div class="session-list">
+              <div class="session">
+                <p class="session__title">Grid refinements</p>
+                <p class="session__meta">Tue · 40 min</p>
+              </div>
+              <div class="session">
+                <p class="session__title">Layout audits</p>
+                <p class="session__meta">Thu · 30 min</p>
+              </div>
+              <div class="session">
+                <p class="session__title">Flex patterns</p>
+                <p class="session__meta">Fri · 50 min</p>
+              </div>
+            </div>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>SkillHub lab · Built for practice</p>
+        <div class="site-footer__links">
+          <a href="#">Support</a>
+          <a href="#">Docs</a>
+          <a href="#">Terms</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

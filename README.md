@@ -27,6 +27,9 @@ python -m http.server 3000
 - [ ] 06-grid-advanced：隱式網格與 dense 補洞。
 - [ ] 更多單元將按 roadmap 推進。
 
+## Projects
+- `projects/skillhub/`：綜合練習小網站，涵蓋 flex/grid/RWD。
+
 ## 提交習慣
 - 使用 Conventional Commits（例：`feat: add cascade exercise`、`docs: update roadmap`）。
 - 一次專注一件事，提交前自我檢查練習是否可在瀏覽器正常顯示。
